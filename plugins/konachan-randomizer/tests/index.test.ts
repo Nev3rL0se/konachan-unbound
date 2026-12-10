@@ -69,6 +69,16 @@ describe('/konosend', () => {
 		expect(await commands.run('konosend', { nsfw: true }, { channel })).toEqual({ content: IMAGE });
 	});
 
+	test('sends explicit pictures in DMs and group DMs', async () => {
+		serve([{ file_url: IMAGE }]);
+		await startPlugin();
+
+		for (const type of [1, 3]) {
+			const channel = { id: '2', type };
+			expect(await commands.run('konosend', { nsfw: true }, { channel })).toEqual({ content: IMAGE });
+		}
+	});
+
 	test('fixes protocol-relative URLs', async () => {
 		serve([{ file_url: '//konachan.com/image/x.png' }]);
 		await startPlugin();

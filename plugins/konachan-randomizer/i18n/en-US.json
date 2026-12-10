@@ -2,7 +2,7 @@
 	"KONOSEND_DESCRIPTION": "Send a random Konachan picture to this channel.",
 	"KONOSELF_DESCRIPTION": "Show a random Konachan picture only to you.",
 	"NSFW_OPTION_DESCRIPTION": "Pull an explicit picture instead of a safe one.",
-	"NSFW_CHANNEL_ONLY": "This channel isn't marked NSFW. Use an NSFW channel for explicit pictures.",
+	"NSFW_CHANNEL_ONLY": "This channel isn't marked NSFW. Use an NSFW channel or a DM for explicit pictures.",
 	"NO_IMAGE_FOUND": "No picture matched. Try again, or loosen your extra tags.",
 	"FETCH_FAILED": "Couldn't reach Konachan: {reason}",
 	"EXTRA_TAGS": "Extra tags",

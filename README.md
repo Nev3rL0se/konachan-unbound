@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/Nev3rL0se/konachan-unbound/main/plugins/konach
 
 | Command | What it does |
 |---------|--------------|
-| `/konosend nsfw?` | Sends a random picture to the channel as you. Explicit only in channels marked NSFW. |
+| `/konosend nsfw?` | Sends a random picture to the channel as you. Explicit only in NSFW channels, DMs and group DMs. |
 | `/konoself nsfw?` | Shows a random picture only to you. |
 
 The **Extra tags** setting adds Konachan tags to every search, such as `scenic sky`.

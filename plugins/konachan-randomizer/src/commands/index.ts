@@ -5,7 +5,12 @@ import { settings } from '@unbound-app/settings';
 
 import { fetchRandomImage } from './fetch-image';
 
-function isNsfwChannel(channel: CommandChannel): boolean {
+const DM = 1;
+const GROUP_DM = 3;
+
+function allowsExplicit(channel: CommandChannel): boolean {
+	if (channel.type === DM || channel.type === GROUP_DM) return true;
+
 	return Reflect.get(channel, 'nsfw') === true || Reflect.get(channel, 'nsfw_') === true;
 }
 
@@ -33,7 +38,7 @@ export function startKonachanCommands() {
 			description: 'KONOSEND_DESCRIPTION',
 			options: { nsfw: commands.option.boolean({ description: 'NSFW_OPTION_DESCRIPTION' }) },
 			async execute({ nsfw = false }, { channel }) {
-				if (nsfw && !isNsfwChannel(channel)) return privately(format('NSFW_CHANNEL_ONLY'));
+				if (nsfw && !allowsExplicit(channel)) return privately(format('NSFW_CHANNEL_ONLY'));
 
 				const { url, error } = await lookUp(nsfw);
 

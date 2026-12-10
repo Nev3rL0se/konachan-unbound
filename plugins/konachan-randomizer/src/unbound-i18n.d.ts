@@ -9,7 +9,7 @@ declare module '@unbound-app/i18n' {
 		readonly KONOSELF_DESCRIPTION: string;
 		/** Pull an explicit picture instead of a safe one. */
 		readonly NSFW_OPTION_DESCRIPTION: string;
-		/** This channel isn't marked NSFW. Use an NSFW channel for explicit pictures. */
+		/** This channel isn't marked NSFW. Use an NSFW channel or a DM for explicit pictures. */
 		readonly NSFW_CHANNEL_ONLY: string;
 		/** No picture matched. Try again, or loosen your extra tags. */
 		readonly NO_IMAGE_FOUND: string;

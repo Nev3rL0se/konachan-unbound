@@ -12,7 +12,7 @@
 			"id": "619474349845643275"
 		}
 	],
-	"version": "1.0.0",
+	"version": "1.1.0",
 	"main": "index.js",
 	"network": [
 		"konachan.com"
