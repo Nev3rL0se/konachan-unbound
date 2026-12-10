@@ -1,0 +1,20 @@
+{
+	"id": "btmc727.konachan-randomizer",
+	"name": "Konachan Randomizer",
+	"description": "Pulls a random picture from Konachan with /konosend and /konoself.",
+	"authors": [
+		{
+			"name": "btmc727",
+			"id": "554071670143451176"
+		},
+		{
+			"name": "Rico040",
+			"id": "619474349845643275"
+		}
+	],
+	"version": "1.0.0",
+	"main": "index.js",
+	"network": [
+		"konachan.com"
+	]
+}
